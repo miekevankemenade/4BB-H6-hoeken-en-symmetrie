@@ -1133,7 +1133,7 @@ function figMozaiek(){
   const M = [230, 150], E = [PT(M, 20, 175), PT(M, 98, 125), PT(M, 200, 175), PT(M, 278, 125)], kl = ['#9FB7E8', '#6F93DD', '#9FB7E8', '#6F93DD'];
   let h = '';
   for (let k = 0; k < 4; k++) h += SP([M, E[k], E[(k + 1) % 4]], kl[k], '#fff', 3);
-  h += SBoog(M, 20, 98, 30, '#fff', '78°', {lk: FK.donker}) + SBoog(M, 98, 200, 26, '#fff', 'B', {lk: FK.donker}) + SBoog(M, 200, 278, 30, '#fff', 'A', {lk: FK.donker});
+  h += SBoog(M, 20, 98, 30, '#fff', '78°', {lk: FK.donker}) + SBoog(M, 98, 200, 26, '#fff', 'A', {lk: FK.donker}) + SBoog(M, 200, 278, 30, '#fff', 'B', {lk: FK.donker});
   return sv(460, 300, h, 'Een mozaïek van vier stukjes');
 }
 /* U2: vijfhoeken rond punt A */
@@ -1212,12 +1212,12 @@ SECTIES.push(
    hint: ['Twee hoeken langs een rechte lat maken samen 180°.', 'Het hek wordt platter. Hoeken die omhoog en omlaag wijzen, worden wijder.', 'In een ruit zijn de hoeken die tegenover elkaar liggen even groot.'],
    uitleg: ['a: ∠L = 180° − 62° = 118°.', 'b: het hek wordt platter. ∠K wordt kleiner, dus ∠L wordt groter.', 'c: ∠M is even groot als ∠K: 62°. ∠N is even groot als ∠L: 118°.']},
 
-  {id: 'b14', nr: '14', deel: '', ctx: 'mozaiek', dom: D62, eind: GESTREKT, route: ['o', 'd', 'u'], vraag: ['De hoek van 78° maakt samen met ∠B een gestrekte hoek.'], type: 'stappen',
-   delen: [{letter: 'a', bij: 0, vraag: ['Bereken ∠B.']}, {letter: 'b', bij: 1, vraag: ['∠B maakt ook een gestrekte hoek met ∠A.', 'Bereken ∠A.']}, {letter: 'c', bij: 2, vraag: ['∠A en de hoek van 78° liggen tegenover elkaar.', 'Wat valt je op?']}],
-   velden: [{tpl: '∠B = 180° − {}° = {}°', ans: [78, 102]}, {tpl: '∠A = 180° − {}° = {}°', ans: [102, 78]},
+  {id: 'b14', nr: '14', deel: '', ctx: 'mozaiek', dom: D62, eind: GESTREKT, route: ['o', 'd', 'u'], vraag: ['De hoek van 78° maakt samen met ∠A een gestrekte hoek.'], type: 'stappen',
+   delen: [{letter: 'a', bij: 0, vraag: ['Bereken ∠A.']}, {letter: 'b', bij: 1, vraag: ['∠A maakt ook een gestrekte hoek met ∠B.', 'Bereken ∠B.']}, {letter: 'c', bij: 2, vraag: ['∠B en de hoek van 78° liggen tegenover elkaar.', 'Wat valt je op?']}],
+   velden: [{tpl: '∠A = 180° − {}° = {}°', ans: [78, 102]}, {tpl: '∠B = 180° − {}° = {}°', ans: [102, 78]},
             {lab: 'Antwoord:', soort: 'keuze', opties: KEUZE.concat(['Ze zijn even groot.', 'Ze zijn samen 90°.', 'Ze zijn samen 360°.']), ans: 1}],
-   hint: ['Een gestrekte hoek is 180°.', 'Bij b: ga uit van ∠B.', 'Vergelijk de uitkomst van b met 78°.'],
-   uitleg: ['a: ∠B = 180° − 78° = 102°.', 'b: ∠A = 180° − 102° = 78°.', 'c: ∠A en de hoek van 78° zijn even groot.', 'Hoeken die bij een kruispunt tegenover elkaar liggen, heten overstaande hoeken. Ze zijn altijd even groot.']},
+   hint: ['Een gestrekte hoek is 180°.', 'Bij b: ga uit van ∠A.', 'Vergelijk de uitkomst van b met 78°.'],
+   uitleg: ['a: ∠A = 180° − 78° = 102°.', 'b: ∠B = 180° − 102° = 78°.', 'c: ∠B en de hoek van 78° zijn even groot.', 'Hoeken die bij een kruispunt tegenover elkaar liggen, heten overstaande hoeken. Ze zijn altijd even groot.']},
 
   {id: 'bU2', nr: 'U2', deel: '', ctx: 'vijf', dom: D62, eind: 'WI/K/3.4 · een aanpak kiezen: hoeken van een tegelpatroon', route: ['u'], vraag: ['Alle hoeken bij punt A zijn even groot.', 'Ook alle hoeken bij punt B zijn even groot.'], type: 'stappen',
    delen: [{letter: 'a', bij: 0, vraag: ['Hoeveel hoeken van tegels liggen er rond punt A?']}, {letter: 'b', bij: 1, vraag: ['Bereken hoe groot elke hoek bij A is.']}, {letter: 'c', bij: 2, vraag: ['Bij B is nog plek voor één tegel.', 'Hoeveel hoeken liggen er dan rond punt B?']}, {letter: 'd', bij: 3, vraag: ['Bereken hoe groot elke hoek bij B is.']}, {letter: 'e', bij: 4, vraag: ['Een tegel heeft 2 hoeken zoals bij A en 3 hoeken zoals bij B.', 'Hoeveel graden zijn alle hoeken van een tegel samen?']}],
